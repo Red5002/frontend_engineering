@@ -3,7 +3,8 @@
 shopt -s extglob
 
 if [[ $# -ne 1 ]]; then
-    printf '%s\n' "Exactly one directory argument is required" >&2
+    printf 'Usage: %s "Project Name"\n' "$0" >&2
+    printf 'Exactly one project name is required.\n' >&2
     exit 1
 fi
 
