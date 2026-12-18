@@ -17,6 +17,9 @@ body {
   width: min(100% - 40px, 1200px);
   margin-inline: auto;
 }
+#services-title {
+  text-align: center;
+}
 .cards {
   background-color: oklch(96.682% 0.00578 307.738 / 0.945);
   display: flex;
